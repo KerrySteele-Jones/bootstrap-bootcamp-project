@@ -1,0 +1,66 @@
+
+body {
+    background-color: #f1faee !important;
+    color: #3D3D3D;
+    font-family: 'Inter', sans-serif !important;
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+h2, h3 {
+  color: #003eaa !important;
+}
+
+h1 {
+  color: #E63946 !important;
+}
+
+.top-nav {
+  background-color: #f1faee;
+}
+
+.blog-section {
+  background-color: #f4a261;
+}
+
+.banner-area{
+  background-image: url('../images/header2.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom left;
+}
+
+.navbar-brand {
+color: #103b77 !important;
+font-size: 2rem !important;
+font-weight: bold;
+}
+
+.footer-two ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-container a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+    color: #000000;
+    font-weight: bold;
+}
+.footer-container a:hover {
+    color: #2a9d8f;
+    
+}
+
+.brand-green {
+  color: #2a9d8f;
+}
+.blog-page .banner-area {
+    background-image: none !important;
+    height: auto !important;
+    min-height: unset !important;
+    padding: 0 !important;
+}
